@@ -1,7 +1,7 @@
 #include <stdio.h>
 
 int main(void) {
-    printf("Hello, Embedded World!\n");
+    printf("Hello, pidors World!\n");
 
     return 0;
 }
